@@ -1,7 +1,9 @@
+import EMICalculator from "./EMICalculator";
 import Image from "next/image";
 
 export default function Home() {
   return (
+    
     <main className="bg-gradient-to-b from-[#02153c] via-[#05235c] to-black text-white min-h-screen">
 
       {/* Navbar */}
@@ -387,7 +389,7 @@ export default function Home() {
       <footer className="border-t border-yellow-500/20 text-center py-8 text-gray-400">
         © 2026 Avarya Capital. All Rights Reserved.
       </footer>
-
+<EMICalculator />
     </main>
   );
 }
